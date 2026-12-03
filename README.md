@@ -2,7 +2,7 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=150&section=header" />
   <h1>Hi , Im SousSeyha 👋</h1>
-  <p><b>Full-Stack Web Developer & Network Enthusiast</b></p>
+  <p><b>Front-End Web Developer & Network Enthusiast</b></p>
 </div>
 
 <!-- Dynamic Typing Sub-header -->
